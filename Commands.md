@@ -6,3 +6,6 @@ All of the following commands are prefixed by `oka.`:
 * ryouko
 * nagatoro
 * velvet
+* mita
+
+The `oka.mita` command selects an image of any of the characters randomly.
