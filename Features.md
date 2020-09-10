@@ -3,3 +3,11 @@ LobitaBot can display images of various characters based on their corresponding 
 Examples:
 
 ![](https://i.imgur.com/ipbYOAH.png)
+
+
+***
+# Planned Functionality
+Below is a list of planned updates to LobitaBot's commands and features.
+
+## Anime Openings
+LobitaBot should be able to retrieve anime openings from some appropriate source, and then embed them into the Discord channel in a playable format.
