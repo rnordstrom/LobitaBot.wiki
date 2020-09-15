@@ -9,5 +9,5 @@ LobitaBot can display images of various characters based on their corresponding 
 # Planned Functionality
 Below is a list of planned updates to LobitaBot's commands and features.
 
-## Anime Openings
-LobitaBot should be able to retrieve anime openings from some appropriate source, and then embed them into the Discord channel in a playable format.
+## Anime Openings & Endings
+LobitaBot should be able to retrieve anime openings and endings from some appropriate source, and then embed them into the Discord channel in a playable format.
